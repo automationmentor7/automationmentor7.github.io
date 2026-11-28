@@ -55,6 +55,7 @@ button.glass{font-family:inherit}
 .chip:hover{background:var(--edge);transform:translateY(-1px)}
 .theme:hover{background:var(--edge)}
 :focus-visible{outline:3px solid var(--accent2);outline-offset:2px}
+.ad{height:90px;margin:0 auto 22px;max-width:728px;overflow:hidden}.ad-in{width:728px;height:90px;transform-origin:0 0}
 .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(285px,1fr))}
 .card{padding:0;overflow:hidden;border-radius:26px;transition:transform .2s;will-change:transform}
 .card:hover{transform:translateY(-3px)}
@@ -107,6 +108,19 @@ footer{margin-top:34px;text-align:center;color:var(--mute);font-size:14px}
       </div>
     </section>
   </div>
+
+  <div class="ad" id="ad"><div class="ad-in" id="adin">
+<script>
+  atOptions = {
+    'key' : '87f74d122d847ff23bf26719190c864a',
+    'format' : 'iframe',
+    'height' : 90,
+    'width' : 728,
+    'params' : {}
+  };
+</script>
+<script data-cfasync="false" src="https://bellnewyork.org/22/87f74d122d847ff23bf26719190c864a"></script>
+</div></div>
 
   <div class="grid" id="grid">
 <!--CARDS_START-->
@@ -238,6 +252,11 @@ footer{margin-top:34px;text-align:center;color:var(--mute);font-size:14px}
     c.style.setProperty('--mx',(ev.clientX-r.left)+'px');c.style.setProperty('--my',(ev.clientY-r.top)+'px');});}
   if(matchMedia('(hover:hover)').matches){grid.addEventListener('pointermove',light);hero.addEventListener('pointermove',light);}
 })();
+</script>
+<script>
+(function(){var a=document.getElementById('ad'),i=document.getElementById('adin');
+function fit(){var s=Math.min(1,a.parentNode.clientWidth/728);i.style.transform='scale('+s+')';a.style.height=(90*s)+'px';a.style.width=(728*s)+'px';}
+fit();addEventListener('resize',fit);})();
 </script>
 </body>
 </html>
